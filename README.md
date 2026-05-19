@@ -1,5 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Abyan Safaraz 👋
 
+🎓 Semester 4 student at Politeknik Negeri Media Kreatif  
+🎮 Game Technology major  
+🛠️ Currently developing games using Unity  
+
+## Tech Stack
+- Unity
+- C#
+- Blender
+
+## About Me
+I enjoy creating interactive game experiences and learning more about game development and design.
+
+---
+Thanks for visiting my profile!
 <!--
 **Strapple/Strapple** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
