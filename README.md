@@ -1,13 +1,10 @@
 # Hi there, I'm Muhammad Abyan Safaraz 👋
-
-🎓 Semester 4 student at Politeknik Negeri Media Kreatif  
-🎮 Game Technology major  
-🛠️ Currently developing games using Unity  
+🎮 Pursuing Game Technology major at Politeknik Negeri Media Kreatif 
+🛠️ Developing games using Unity  
 
 ## Tech Stack
 - Unity
 - C#
-- Blender
 
 ## About Me
 I enjoy creating interactive game experiences and learning more about game development and design.
